@@ -1,6 +1,6 @@
 # Organization logos
 
-These transparent PNGs are copied from the SREGym repository's
+Most of these transparent PNGs are copied from the SREGym repository's
 [`assets/who-uses`](https://github.com/SREGym/SREGym/tree/main/assets/who-uses)
 directory. They are the same light and dark variants used in the
 [README logo wall](https://github.com/SREGym/SREGym#who-uses-sregym).
@@ -24,6 +24,10 @@ prepared PNGs are copied unchanged from the SREGym README assets.
 LUMS uses the blue header logo and white footer logo from its official website.
 Both PNGs are prepared in the SREGym repository and copied here unchanged.
 
+Sphinx's original wordmark is saved as `source/sphinx.svg` from its official
+website. The dark PNG preserves its cream fill. The light PNG uses dark lettering
+with the same paths.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.
@@ -31,7 +35,7 @@ Set an organization's optional `file` field when its asset filename differs
 from its ID.
 Set `category` to `company` or `university`. Companies and universities appear in
 separate sections, with companies first.
-Desktop rows follow the README: four companies or five universities. Logos use
+Desktop rows follow the README: five companies or five universities. Logos use
 their own widths, with gaps between them instead of fixed-width cells.
 On wider screens, logos and gaps scale together to fill more of the page.
 Use plain local asset paths. The deployed Amplify image optimizer fails to load

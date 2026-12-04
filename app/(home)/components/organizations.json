@@ -240,6 +240,21 @@
     "category": "company"
   },
   {
+    "id": "sphinx",
+    "name": "Sphinx",
+    "href": "https://sphinx.ai/",
+    "displayHeight": 44,
+    "light": {
+      "width": 612,
+      "height": 192
+    },
+    "dark": {
+      "width": 612,
+      "height": 192
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
