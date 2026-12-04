@@ -23,6 +23,11 @@ export const coverageEntries: CoverageEntry[] = [
     },
   },
   {
+    title: "Sphinx sets a new state-of-the-art on SREGym",
+    href: "https://sphinx.ai/blog/sphinx-sets-a-new-state-of-the-art-on-sregym",
+    after: " by Sphinx",
+  },
+  {
     before: "Featured in ",
     title: "One agent diagnosed 1.5x as many faults as a team",
     href: "https://www.nofire.ai/research/evals",

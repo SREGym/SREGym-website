@@ -7,8 +7,8 @@ const organizationGroups = [
   {
     id: "company",
     title: "Companies",
-    columns: 4,
-    rowClassName: "lg:gap-x-[calc(4.5rem*var(--organization-logo-scale))]",
+    columns: 5,
+    rowClassName: "lg:gap-x-[calc(1.5rem*var(--organization-logo-scale))]",
     linkClassName: "h-12 lg:h-[calc(3rem*var(--organization-logo-scale))]",
   },
   {
