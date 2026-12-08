@@ -31,6 +31,9 @@ with the same paths.
 Harness uses the color wordmark from its header and the white wordmark from its
 footer. Both PNGs are copied from the SREGym README assets.
 
+CoreWeave uses the SVG from its official website header. The blue symbol stays
+the same in both themes, while the wordmark follows the text color.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.
