@@ -28,6 +28,9 @@ Sphinx's original wordmark is saved as `source/sphinx.svg` from its official
 website. The dark PNG preserves its cream fill. The light PNG uses dark lettering
 with the same paths.
 
+Harness uses the color wordmark from its header and the white wordmark from its
+footer. Both PNGs are copied from the SREGym README assets.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.

@@ -255,6 +255,21 @@
     "category": "company"
   },
   {
+    "id": "harness",
+    "name": "Harness",
+    "href": "https://www.harness.io/",
+    "displayHeight": 37,
+    "light": {
+      "width": 641,
+      "height": 150
+    },
+    "dark": {
+      "width": 638,
+      "height": 150
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
