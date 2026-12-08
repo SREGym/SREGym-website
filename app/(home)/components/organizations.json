@@ -270,6 +270,21 @@
     "category": "company"
   },
   {
+    "id": "coreweave",
+    "name": "CoreWeave",
+    "href": "https://www.coreweave.com/",
+    "displayHeight": 31,
+    "light": {
+      "width": 597,
+      "height": 95
+    },
+    "dark": {
+      "width": 597,
+      "height": 95
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
