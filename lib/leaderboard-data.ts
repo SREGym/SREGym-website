@@ -263,6 +263,23 @@ export const liteLeaderboardData: RunEntry[] = [
     ttmSeconds: 97.1,
     tokens: "277K",
   },
+  // SREGym-Lite 1.1: 17 faults, three attempts each (51 runs), without noise.
+  // Times are means; TTM is cumulative. The 331,272-token mean covers both
+  // diagnosis and mitigation and is displayed as 331K.
+  {
+    agent: "Cortex XCOR AI SRE",
+    thirdParty: {
+      website: "https://www.paloaltonetworks.com/cortex/xcor",
+    },
+    model: "GPT-6.2 Astra (medium)",
+    noise: false,
+    diagPct: 100.0,
+    mitPct: 100.0,
+    e2ePct: 100.0,
+    ttdSeconds: 110.0,
+    ttmSeconds: 222.1,
+    tokens: "331272",
+  },
   {
     agent: "CloudThinker",
     thirdParty: {
