@@ -4,6 +4,7 @@ export type RunEntry = {
     website?: string;
   };
   model: string;
+  modelNote?: string;
   noise: boolean;
   diagPct: number;
   mitPct: number;
@@ -264,21 +265,36 @@ export const liteLeaderboardData: RunEntry[] = [
     tokens: "277K",
   },
   // SREGym-Lite 1.1: 17 faults, three attempts each (51 runs), without noise.
-  // Times are means; TTM is cumulative. The 331,272-token mean covers both
-  // diagnosis and mitigation and is displayed as 331K.
+  // Times are means; TTM is cumulative. Tokens cover diagnosis and mitigation.
   {
     agent: "Cortex XCOR AI SRE",
     thirdParty: {
       website: "https://www.paloaltonetworks.com/cortex/xcor",
     },
-    model: "GPT-6.2 Astra (medium)",
+    model: "GPT-6.2 Astra (low/medium)",
+    modelNote: "Low reasoning effort for diagnosis; medium for mitigation.",
     noise: false,
     diagPct: 100.0,
     mitPct: 100.0,
     e2ePct: 100.0,
-    ttdSeconds: 110.0,
-    ttmSeconds: 222.1,
-    tokens: "331272",
+    ttdSeconds: 28.5,
+    ttmSeconds: 115.3,
+    tokens: "300K",
+  },
+  // Third-party submission: 17 faults, three attempts each (51 runs).
+  {
+    agent: "Talos",
+    thirdParty: {},
+    model: "GPT-6 Astra (low/low/ultra)",
+    modelNote:
+      "Low reasoning effort for the investigator and internal diagnosis reviewer; ultra for mitigation.",
+    noise: false,
+    diagPct: 100.0,
+    mitPct: 100.0,
+    e2ePct: 100.0,
+    ttdSeconds: 144.3,
+    ttmSeconds: 296.4,
+    tokens: "630K",
   },
   {
     agent: "CloudThinker",

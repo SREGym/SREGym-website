@@ -32,14 +32,17 @@ function CustomTick({
   x,
   y,
   payload,
+  modelNote,
 }: {
   x: number;
   y: number;
   payload: { value: string };
+  modelNote?: string;
 }) {
   const [agent, model] = payload.value.split("\n");
   return (
     <g transform={`translate(${x},${y})`}>
+      {modelNote && <title>{modelNote}</title>}
       <text
         x={-8}
         y={-6}
@@ -74,6 +77,7 @@ export function LeaderboardChart({ data }: { data: RankedRunEntry[] }) {
     .sort((a, b) => a.rank - b.rank)
     .map((d) => ({
       name: `${d.agent}${d.thirdParty ? " *" : ""}${d.noise ? " ✱" : ""}\n${d.model}`,
+      modelNote: d.modelNote,
       value:
         metric === "tokens"
           ? parseTokenCount(d.tokens)
@@ -117,7 +121,16 @@ export function LeaderboardChart({ data }: { data: RankedRunEntry[] }) {
                 width={200}
                 tickLine={false}
                 axisLine={false}
-                tick={CustomTick as never}
+                tick={(props) => (
+                  <CustomTick
+                    {...props}
+                    modelNote={
+                      chartData.find(
+                        (entry) => entry.name === props.payload.value,
+                      )?.modelNote
+                    }
+                  />
+                )}
               />
               <Bar
                 dataKey="value"

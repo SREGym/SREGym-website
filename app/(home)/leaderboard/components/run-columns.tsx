@@ -6,7 +6,8 @@ import {
   HoverCardTrigger,
 } from "@/components/ui/hover-card";
 import { ColumnDef, Column } from "@tanstack/react-table";
-import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react";
+import { ArrowDown, ArrowUp, ArrowUpDown, Info } from "lucide-react";
+import { useId, useState } from "react";
 import Claude from "@lobehub/icons/es/Claude";
 import ZAI from "@lobehub/icons/es/ZAI";
 import OpenAI from "@lobehub/icons/es/OpenAI";
@@ -82,6 +83,48 @@ function ModelIcon({ model }: { model: string }) {
   return null;
 }
 
+function ModelCell({ entry }: { entry: RankedRunEntry }) {
+  const noteId = useId();
+  const [noteOpen, setNoteOpen] = useState(false);
+
+  return (
+    <div className="flex items-center gap-2">
+      <div className="rounded-full border bg-white">
+        <ModelIcon model={entry.model} />
+      </div>
+      <span>{entry.model}</span>
+      {entry.modelNote && (
+        <HoverCard
+          open={noteOpen}
+          onOpenChange={setNoteOpen}
+          openDelay={0}
+          closeDelay={0}
+        >
+          <HoverCardTrigger asChild>
+            <button
+              type="button"
+              aria-label={`Reasoning effort for ${entry.agent}`}
+              aria-describedby={noteId}
+              onClick={() => setNoteOpen(true)}
+              className="text-muted-foreground hover:text-foreground focus-visible:ring-ring inline-flex size-5 shrink-0 cursor-help items-center justify-center rounded-sm focus-visible:ring-2 focus-visible:outline-none"
+            >
+              <Info className="size-4" aria-hidden="true" />
+            </button>
+          </HoverCardTrigger>
+          <HoverCardContent
+            id={noteId}
+            role="tooltip"
+            className="animate-none font-mono text-sm/relaxed"
+            style={{ width: "20rem", maxWidth: "calc(100vw - 2rem)" }}
+          >
+            {entry.modelNote}
+          </HoverCardContent>
+        </HoverCard>
+      )}
+    </div>
+  );
+}
+
 export const runColumns: ColumnDef<RankedRunEntry>[] = [
   {
     id: "rank",
@@ -148,14 +191,7 @@ export const runColumns: ColumnDef<RankedRunEntry>[] = [
   {
     accessorKey: "model",
     header: ({ column }) => <SortableHeader column={column} label="Model" />,
-    cell: ({ row }) => (
-      <div className="flex items-center gap-2">
-        <div className="rounded-full border bg-white">
-          <ModelIcon model={row.original.model} />
-        </div>
-        <span>{row.original.model}</span>
-      </div>
-    ),
+    cell: ({ row }) => <ModelCell entry={row.original} />,
   },
   {
     accessorKey: "noise",
