@@ -34,6 +34,15 @@ footer. Both PNGs are copied from the SREGym README assets.
 CoreWeave uses the SVG from its official website header. The blue symbol stays
 the same in both themes, while the wordmark follows the text color.
 
+MeldHQ combines its official symbol with the header's DM Sans lettering, saved as
+SVG paths. The dark version follows the header colors; the light version uses
+dark lettering. Both PNGs are copied from the SREGym README assets.
+
+Soongsil University's signature was supplied by the Talos team in
+[submission #1265](https://github.com/SREGym/SREGym/issues/1265#issuecomment-7890046042).
+The PNGs use matching transparent light and dark signatures from the university's
+official website. The supplied original is saved as `source/soongsil-signature.png`.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.

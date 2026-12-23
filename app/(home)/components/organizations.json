@@ -285,6 +285,21 @@
     "category": "company"
   },
   {
+    "id": "meldhq",
+    "name": "MeldHQ",
+    "href": "https://meldhq.net/",
+    "displayHeight": 29,
+    "light": {
+      "width": 488,
+      "height": 109
+    },
+    "dark": {
+      "width": 488,
+      "height": 109
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
@@ -417,6 +432,21 @@
     "dark": {
       "width": 477,
       "height": 183
+    },
+    "category": "university"
+  },
+  {
+    "id": "soongsil",
+    "name": "Soongsil University",
+    "href": "https://ssu.ac.kr/",
+    "displayHeight": 37,
+    "light": {
+      "width": 642,
+      "height": 140
+    },
+    "dark": {
+      "width": 642,
+      "height": 140
     },
     "category": "university"
   }
