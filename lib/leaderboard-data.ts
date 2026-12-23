@@ -281,11 +281,11 @@ export const liteLeaderboardData: RunEntry[] = [
     ttmSeconds: 115.3,
     tokens: "300K",
   },
-  // Verified submission #1274: standalone MeldHQ native multi-agent, v94104eda.
+  // Verified submission #1274: standalone Meld AI SRE native multi-agent, v94104eda.
   // 17 faults, three attempts each (51 runs), using mean times and cumulative
   // TTM. Mean tokens retain 146,605,599 / 51; the UI displays 2.87M.
   {
-    agent: "MeldHQ",
+    agent: "Meld AI SRE",
     thirdParty: {
       website: "https://meldhq.net/",
     },
