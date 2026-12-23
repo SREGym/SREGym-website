@@ -281,10 +281,29 @@ export const liteLeaderboardData: RunEntry[] = [
     ttmSeconds: 115.3,
     tokens: "300K",
   },
+  // Verified submission #1274: standalone MeldHQ native multi-agent, v94104eda.
+  // 17 faults, three attempts each (51 runs), using mean times and cumulative
+  // TTM. Mean tokens retain 146,605,599 / 51; the UI displays 2.87M.
+  {
+    agent: "MeldHQ",
+    thirdParty: {
+      website: "https://meldhq.net/",
+    },
+    model: "Claude Sonnet 5.5 (medium)",
+    noise: false,
+    diagPct: 100.0,
+    mitPct: 100.0,
+    e2ePct: 100.0,
+    ttdSeconds: 114.1,
+    ttmSeconds: 238.9,
+    tokens: "2874619.588235294",
+  },
   // Third-party submission: 17 faults, three attempts each (51 runs).
   {
     agent: "Talos",
-    thirdParty: {},
+    thirdParty: {
+      website: "https://github.com/project-talos-sre",
+    },
     model: "GPT-6 Astra (low/low/ultra)",
     modelNote:
       "Low reasoning effort for the investigator and internal diagnosis reviewer; ultra for mitigation.",
