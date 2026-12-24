@@ -300,6 +300,66 @@
     "category": "company"
   },
   {
+    "id": "palo-alto-networks",
+    "name": "Palo Alto Networks",
+    "href": "https://www.paloaltonetworks.com/",
+    "displayHeight": 32,
+    "light": {
+      "width": 642,
+      "height": 130
+    },
+    "dark": {
+      "width": 642,
+      "height": 130
+    },
+    "category": "company"
+  },
+  {
+    "id": "stackgen",
+    "name": "StackGen",
+    "href": "https://stackgen.com/",
+    "displayHeight": 33,
+    "light": {
+      "width": 628,
+      "height": 136
+    },
+    "dark": {
+      "width": 628,
+      "height": 136
+    },
+    "category": "company"
+  },
+  {
+    "id": "redhat",
+    "name": "Red Hat",
+    "href": "https://www.redhat.com/en",
+    "displayHeight": 36,
+    "light": {
+      "width": 580,
+      "height": 147
+    },
+    "dark": {
+      "width": 580,
+      "height": 147
+    },
+    "category": "company"
+  },
+  {
+    "id": "talkops",
+    "name": "TalkOps",
+    "href": "https://talkops.ai/",
+    "displayHeight": 46,
+    "light": {
+      "width": 482,
+      "height": 164
+    },
+    "dark": {
+      "width": 482,
+      "height": 164
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",

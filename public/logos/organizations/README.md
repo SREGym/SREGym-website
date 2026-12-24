@@ -43,6 +43,24 @@ Soongsil University's signature was supplied by the Talos team in
 The PNGs use matching transparent light and dark signatures from the university's
 official website. The supplied original is saved as `source/soongsil-signature.png`.
 
+Palo Alto Networks uses the SVG from its official blog. Its orange symbol stays
+the same in both themes, while the dark variant uses light lettering.
+
+StackGen uses the SVG from its official header and footer. The dark variant
+preserves the original cream and white fills; the light variant uses dark fills
+with the same paths. Both companies' PNGs are copied from the SREGym README assets.
+
+Red Hat uses the standard and reverse-color horizontal logos from its brand
+standards page. The saved SVGs omit the example's background rectangle and trim
+the outer canvas, preserving all logo paths and colors, including the black hat
+band. Both PNGs are copied from the SREGym README assets.
+
+TalkOps uses its official header logo. `source/talkops-original.svg` preserves the
+download; `source/talkops.svg` outlines its Inter lettering so rendering does not
+depend on installed fonts. The blue and green symbol stays the same in both
+themes, while the light variant uses dark lettering. Both PNGs are copied from
+the SREGym README assets.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.

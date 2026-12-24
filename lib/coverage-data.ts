@@ -23,6 +23,39 @@ export const coverageEntries: CoverageEntry[] = [
     },
   },
   {
+    title: "Cortex XCOR AI SRE Scores 100% End-to-End on SREGym-Lite",
+    href: "https://www.paloaltonetworks.com/blog/observability/sregym-lite/",
+    after: " by Palo Alto Networks",
+  },
+  {
+    title:
+      "Evaluating Aiden World Model with Aiden for SRE - The AI SRE for enterprise",
+    href: "https://stackgen.com/blog/evaluating-aiden-world-model",
+    after: " by StackGen",
+  },
+  {
+    before: "Featured in ",
+    title: "Coding Agent Leaderboard",
+    href: "https://huggingface.co/spaces/red-hat-emerging-technologies/coding-agent-leaderboard",
+    after: " by Red Hat Emerging Technologies",
+  },
+  {
+    title:
+      "The Evaluation Factory: How We Make Agents Measurably Better, Run After Run",
+    href: "https://komodor.com/blog/evaluation-factory-ai-agents/",
+    after: " by Komodor",
+  },
+  {
+    title: "Switching Bluebox to Sonnet 5.5: the eval results",
+    href: "https://blog.bluebox.ai/switching-bluebox-to-sonnet-5-5-the-eval-results/",
+    after: " by Bluebox",
+  },
+  {
+    title: "Benchmarked on live Kubernetes outages",
+    href: "https://talkops.ai/",
+    after: " by TalkOps",
+  },
+  {
     title: "Sphinx sets a new state-of-the-art on SREGym",
     href: "https://sphinx.ai/blog/sphinx-sets-a-new-state-of-the-art-on-sregym",
     after: " by Sphinx",
