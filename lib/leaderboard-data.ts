@@ -250,6 +250,23 @@ export const liteLeaderboardData: RunEntry[] = [
     ttmSeconds: 65.9,
     tokens: "554K",
   },
+  // Verified submission #1281: Claude Code with MeldHQ's MCP server.
+  // 17 faults, three attempts each (51 runs), without noise; TTM is cumulative.
+  // Mean tokens retain 11,467,308 / 51; the UI displays 225K.
+  {
+    agent: "MeldHQ MCP + Claude Code",
+    thirdParty: {
+      website: "https://meldhq.net/",
+    },
+    model: "Claude Sonnet 5.5 (medium)",
+    noise: false,
+    diagPct: 100.0,
+    mitPct: 100.0,
+    e2ePct: 100.0,
+    ttdSeconds: 64.52,
+    ttmSeconds: 89.19,
+    tokens: "224849.17647058822",
+  },
   {
     agent: "Chiron + Claude Code",
     thirdParty: {
