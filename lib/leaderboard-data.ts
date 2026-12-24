@@ -283,6 +283,7 @@ export const liteLeaderboardData: RunEntry[] = [
   },
   // SREGym-Lite 1.1: 17 faults, three attempts each (51 runs), without noise.
   // Times are means; TTM is cumulative. Tokens cover diagnosis and mitigation.
+  // Mean tokens are 140,579 per run, counting each shared loop once.
   {
     agent: "Cortex XCOR AI SRE",
     thirdParty: {
@@ -294,9 +295,9 @@ export const liteLeaderboardData: RunEntry[] = [
     diagPct: 100.0,
     mitPct: 100.0,
     e2ePct: 100.0,
-    ttdSeconds: 28.5,
-    ttmSeconds: 115.3,
-    tokens: "300K",
+    ttdSeconds: 28.7,
+    ttmSeconds: 62.2,
+    tokens: "140579",
   },
   // Verified submission #1274: standalone Meld AI SRE native multi-agent, v94104eda.
   // 17 faults, three attempts each (51 runs), using mean times and cumulative
