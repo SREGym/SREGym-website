@@ -236,10 +236,13 @@ test("Radar results remain in the active leaderboard views, not the historical L
   assert.ok(!lite0720LeaderboardData.some((run) => run.agent === agent));
 });
 
-test("Radar ranks first in both clean cohorts and is absent from noisy results", () => {
-  for (const entries of [liteLeaderboardData, runLeaderboardData]) {
+test("Cortex leads clean Lite, Radar leads the full cohort and has no noisy runs", () => {
+  for (const [entries, expectedLeader] of [
+    [liteLeaderboardData, "Cortex XCOR AI SRE"],
+    [runLeaderboardData, agent],
+  ]) {
     const ranked = rankLeaderboardEntries(entries.filter((run) => !run.noise));
-    assert.equal(ranked[0].agent, agent);
+    assert.equal(ranked[0].agent, expectedLeader);
     assert.equal(ranked[0].rank, 1);
     assert.ok(!entries.some((run) => run.agent === agent && run.noise));
   }
