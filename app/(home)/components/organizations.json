@@ -360,6 +360,36 @@
     "category": "company"
   },
   {
+    "id": "seylo",
+    "name": "Seylo",
+    "href": "https://seylo.in/",
+    "displayHeight": 44,
+    "light": {
+      "width": 458,
+      "height": 160
+    },
+    "dark": {
+      "width": 458,
+      "height": 160
+    },
+    "category": "company"
+  },
+  {
+    "id": "enterpriseflow",
+    "name": "EnterpriseFlow",
+    "href": "https://efresur.cn/",
+    "displayHeight": 28,
+    "light": {
+      "width": 623,
+      "height": 91
+    },
+    "dark": {
+      "width": 623,
+      "height": 91
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
