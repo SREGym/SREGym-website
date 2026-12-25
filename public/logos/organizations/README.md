@@ -61,6 +61,15 @@ depend on installed fonts. The blue and green symbol stays the same in both
 themes, while the light variant uses dark lettering. Both PNGs are copied from
 the SREGym README assets.
 
+Seylo uses the official horizontal light and dark lockups from its website,
+including their original wordmark paths and navy, white, and mint colors.
+
+EnterpriseFlow combines its official EF pixel-key symbol with the header's
+wordmark styling. The lettering is outlined using the native macOS system font
+at weight 750 with the header's tracking. The blue symbol stays the same in both
+themes, while the light version uses dark lettering and a dark E. Both companies'
+PNGs are copied from the SREGym README assets.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.

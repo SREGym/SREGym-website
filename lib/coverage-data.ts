@@ -56,6 +56,11 @@ export const coverageEntries: CoverageEntry[] = [
     after: " by TalkOps",
   },
   {
+    title: "SREGym-Lite benchmark results",
+    href: "https://efresur.cn/#benchmarks",
+    after: " by EnterpriseFlow",
+  },
+  {
     title: "Sphinx sets a new state-of-the-art on SREGym",
     href: "https://sphinx.ai/blog/sphinx-sets-a-new-state-of-the-art-on-sregym",
     after: " by Sphinx",
