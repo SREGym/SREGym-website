@@ -70,6 +70,11 @@ at weight 750 with the header's tracking. The blue symbol stays the same in both
 themes, while the light version uses dark lettering and a dark E. Both companies'
 PNGs are copied from the SREGym README assets.
 
+Splunk uses the official "Splunk by Cisco" wordmark from its website header.
+Its original paths are preserved, with dark lettering for light backgrounds and
+light lettering for dark backgrounds. Both PNGs are copied from the SREGym
+README assets.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.
