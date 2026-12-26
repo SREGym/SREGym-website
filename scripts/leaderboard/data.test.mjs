@@ -18,6 +18,7 @@ const {
   lite0720LeaderboardData,
   liteLeaderboardData,
   runLeaderboardData,
+  clean1120LeaderboardData,
   noisy1120LeaderboardData,
   rankLeaderboardEntries,
   parseTokenCount,
@@ -132,7 +133,10 @@ test("the full leaderboard uses one updated cohort and preserves the clean resul
   assert.equal(full.evaluationNote, undefined);
   assert.deepEqual(
     full.entries.filter((entry) => !entry.noise),
-    runLeaderboardData.filter((entry) => !entry.noise),
+    [
+      ...runLeaderboardData.filter((entry) => !entry.noise),
+      ...clean1120LeaderboardData,
+    ],
   );
   const lite = leaderboardBenchmarks.find(
     (entry) => entry.id === "sregym-lite-1004",

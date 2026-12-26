@@ -317,6 +317,23 @@ export const liteLeaderboardData: RunEntry[] = [
     tokens: "2874619.588235294",
   },
   // Third-party submission: 17 faults, three attempts each (51 runs).
+  // Verified submission #1297: standalone Meld AI SRE with DeepSeek.
+  // Recomputed mean tokens are 3,067,289; the UI displays 3.07M.
+  {
+    agent: "Meld AI SRE",
+    thirdParty: {
+      website: "https://meldhq.net/",
+    },
+    model: "DeepSeek V4.1 Flash 1214 (high)",
+    noise: false,
+    diagPct: 92.2,
+    mitPct: 100.0,
+    e2ePct: 92.2,
+    ttdSeconds: 323.2,
+    ttmSeconds: 458.9,
+    tokens: "3067289",
+  },
+  // Third-party submission: 17 faults, three attempts each (51 runs).
   {
     agent: "Talos",
     thirdParty: {
@@ -753,6 +770,25 @@ export const lite0720LeaderboardData: RunEntry[] = [
   },
 ];
 
+// Verified submission #1298: 85 faults, three attempts each (255 runs), without
+// noise. Missing grades count as failures; mean times use recorded measurements.
+export const clean1120LeaderboardData: RunEntry[] = [
+  {
+    agent: "MeldHQ MCP + Claude Code",
+    thirdParty: {
+      website: "https://meldhq.net/",
+    },
+    model: "Claude Sonnet 5.5 (medium)",
+    noise: false,
+    diagPct: 94.1,
+    mitPct: 91.4,
+    e2ePct: 89.4,
+    ttdSeconds: 167.2,
+    ttmSeconds: 431.2,
+    tokens: "585K",
+  },
+];
+
 // Third-party submission: 85 faults, two attempts each (170 runs), with noise.
 // This cohort retains 70 original faults and adds 15 ported variants; the
 // 20 deprecated original faults are omitted.
@@ -788,6 +824,10 @@ export const leaderboardBenchmarks: LeaderboardBenchmark[] = [
     summary: "SREGym-1120 · 85 faults",
     supportsNoise: true,
     cohortHref: "/problems/cohorts/sregym-1120",
-    entries: [...runLeaderboardData, ...noisy1120LeaderboardData],
+    entries: [
+      ...runLeaderboardData,
+      ...clean1120LeaderboardData,
+      ...noisy1120LeaderboardData,
+    ],
   },
 ];
