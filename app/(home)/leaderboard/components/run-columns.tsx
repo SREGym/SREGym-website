@@ -9,6 +9,7 @@ import { ColumnDef, Column } from "@tanstack/react-table";
 import { ArrowDown, ArrowUp, ArrowUpDown, Info } from "lucide-react";
 import { useId, useState } from "react";
 import Claude from "@lobehub/icons/es/Claude";
+import DeepSeek from "@lobehub/icons/es/DeepSeek";
 import ZAI from "@lobehub/icons/es/ZAI";
 import OpenAI from "@lobehub/icons/es/OpenAI";
 import Kimi from "@lobehub/icons/es/Kimi";
@@ -79,6 +80,7 @@ function ModelIcon({ model }: { model: string }) {
   if (lower.includes("gpt") || lower.includes("codex"))
     return <OpenAI.Avatar size={28} background="#fff" color="#000" />;
   if (lower.includes("kimi")) return <Kimi.Avatar size={28} />;
+  if (lower.includes("deepseek")) return <DeepSeek.Avatar size={28} />;
   if (lower.includes("glm")) return <ZAI.Avatar size={28} />;
   return null;
 }
