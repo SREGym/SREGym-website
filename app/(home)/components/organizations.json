@@ -390,6 +390,21 @@
     "category": "company"
   },
   {
+    "id": "splunk",
+    "name": "Splunk",
+    "href": "https://www.splunk.com/",
+    "displayHeight": 44,
+    "light": {
+      "width": 522,
+      "height": 198
+    },
+    "dark": {
+      "width": 522,
+      "height": 198
+    },
+    "category": "company"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
