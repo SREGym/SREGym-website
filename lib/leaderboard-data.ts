@@ -234,6 +234,37 @@ export const runLeaderboardData: RunEntry[] = [
 // attempts and timeouts count as failures; time means use runs with recorded
 // values.
 export const liteLeaderboardData: RunEntry[] = [
+  // Verified submission #1302: 17 faults, three attempts each (51 runs).
+  {
+    agent: "Nightshift MCP + Claude Code",
+    thirdParty: {
+      website: "https://seylo.in/",
+    },
+    model: "Claude Opus 5.5 (medium)",
+    noise: false,
+    diagPct: 100.0,
+    mitPct: 100.0,
+    e2ePct: 100.0,
+    ttdSeconds: 28.3,
+    ttmSeconds: 69.4,
+    tokens: "170K",
+  },
+  // Verified submission #1317: 51 runs, using the original GPT-5.4
+  // diagnosis grades.
+  {
+    agent: "HolmesGPT",
+    thirdParty: {
+      website: "https://holmesgpt.dev/",
+    },
+    model: "GPT-6.1 Terra (default)",
+    noise: false,
+    diagPct: 68.6,
+    mitPct: 88.2,
+    e2ePct: 64.7,
+    ttdSeconds: 124.1,
+    ttmSeconds: 268.5,
+    tokens: "1.34M",
+  },
   // Third-party submission: 17 faults, three attempts each (51 runs), using
   // original grades. TTM is cumulative; token usage includes cached input.
   {
@@ -789,10 +820,26 @@ export const clean1120LeaderboardData: RunEntry[] = [
   },
 ];
 
-// Third-party submission: 85 faults, two attempts each (170 runs), with noise.
-// This cohort retains 70 original faults and adds 15 ported variants; the
-// 20 deprecated original faults are omitted.
+// These noisy submissions use the 85-fault cohort, which retains 70 original
+// faults and adds 15 ported variants. The 20 deprecated faults are omitted.
 export const noisy1120LeaderboardData: RunEntry[] = [
+  // Verified submission #1308: three attempts per fault (255 runs). The three
+  // missing mitigation submissions count as failures. Mean TTM uses 252 values.
+  {
+    agent: "MeldHQ MCP + Claude Code",
+    thirdParty: {
+      website: "https://meldhq.net/",
+    },
+    model: "Claude Sonnet 5.5 (medium)",
+    noise: true,
+    diagPct: 98.0,
+    mitPct: 94.1,
+    e2ePct: 93.3,
+    ttdSeconds: 137.5,
+    ttmSeconds: 403.1,
+    tokens: "770K",
+  },
+  // Third-party submission: two attempts per fault (170 runs).
   {
     agent: "Chiron + Claude Code",
     thirdParty: {

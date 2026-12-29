@@ -107,20 +107,25 @@ test("the original Chiron Lite results stay in the active clean Lite cohort", ()
 });
 
 test("Chiron's 170-run noisy submission preserves its results and link", () => {
-  assert.deepEqual(noisy1120LeaderboardData, [
-    {
-      agent: "Chiron + Claude Code",
-      thirdParty: { website: "https://chironvision.ai/" },
-      model: "Claude Sonnet 4.6 (medium)",
-      noise: true,
-      diagPct: 87.1,
-      mitPct: 80.6,
-      e2ePct: 72.9,
-      ttdSeconds: 126.2,
-      ttmSeconds: 293.0,
-      tokens: "732K",
-    },
-  ]);
+  assert.deepEqual(
+    noisy1120LeaderboardData.filter(
+      (run) => run.agent === "Chiron + Claude Code",
+    ),
+    [
+      {
+        agent: "Chiron + Claude Code",
+        thirdParty: { website: "https://chironvision.ai/" },
+        model: "Claude Sonnet 4.6 (medium)",
+        noise: true,
+        diagPct: 87.1,
+        mitPct: 80.6,
+        e2ePct: 72.9,
+        ttdSeconds: 126.2,
+        ttmSeconds: 293.0,
+        tokens: "732K",
+      },
+    ],
+  );
 });
 
 test("the full leaderboard uses one updated cohort and preserves the clean results", () => {
@@ -146,7 +151,7 @@ test("the full leaderboard uses one updated cohort and preserves the clean resul
   );
 });
 
-test("the noisy view includes Chiron and all existing results without changing their scores", () => {
+test("the noisy view ranks MeldHQ first and preserves the existing results", () => {
   const full = leaderboardBenchmarks.find(
     (entry) => entry.id === "sregym-1120",
   );
@@ -164,11 +169,12 @@ test("the noisy view includes Chiron and all existing results without changing t
   );
   assert.deepEqual(
     ranked.map((entry) => entry.e2ePct),
-    [72.9, 53.7, 45.9, 39.6, 26.7],
+    [93.3, 72.9, 53.7, 45.9, 39.6, 26.7],
   );
+  assert.equal(ranked[0].agent, "MeldHQ MCP + Claude Code");
   assert.deepEqual(
     ranked.map((entry) => entry.rank),
-    [1, 2, 3, 4, 5],
+    [1, 2, 3, 4, 5, 6],
   );
 });
 
