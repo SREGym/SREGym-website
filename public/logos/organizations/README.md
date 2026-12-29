@@ -75,14 +75,18 @@ Its original paths are preserved, with dark lettering for light backgrounds and
 light lettering for dark backgrounds. Both PNGs are copied from the SREGym
 README assets.
 
+HolmesGPT uses the CNCF artwork repository's color and white horizontal logos.
+ClickHouse uses the black and white wordmarks from its official logo download.
+The PNGs are copied from the SREGym README assets.
+
 When updating the logo wall, copy both theme variants and update the organization
 list, links, display heights, and native image dimensions in
 `app/(home)/components/organizations.json` to match the SREGym README.
 Set an organization's optional `file` field when its asset filename differs
 from its ID.
-Set `category` to `company` or `university`. Companies and universities appear in
-separate sections, with companies first.
-Desktop rows follow the README: five companies or five universities. Logos use
+Set `category` to `company`, `project`, or `university`. Companies and projects
+appear together, followed by universities.
+Desktop rows follow the README, with up to five logos per row. Logos use
 their own widths, with gaps between them instead of fixed-width cells.
 On wider screens, logos and gaps scale together to fill more of the page.
 Use plain local asset paths. The deployed Amplify image optimizer fails to load

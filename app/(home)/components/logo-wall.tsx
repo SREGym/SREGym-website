@@ -6,7 +6,8 @@ type Organization = (typeof organizations)[number] & { file?: string };
 const organizationGroups = [
   {
     id: "company",
-    title: "Companies",
+    title: "Companies and projects",
+    categories: ["company", "project"],
     columns: 5,
     rowClassName: "lg:gap-x-[calc(1.5rem*var(--organization-logo-scale))]",
     linkClassName: "h-12 lg:h-[calc(3rem*var(--organization-logo-scale))]",
@@ -14,12 +15,15 @@ const organizationGroups = [
   {
     id: "university",
     title: "Universities",
+    categories: ["university"],
     columns: 5,
     rowClassName: "lg:gap-x-[calc(1.5rem*var(--organization-logo-scale))]",
     linkClassName: "h-16 lg:h-[calc(4rem*var(--organization-logo-scale))]",
   },
 ].map((group) => {
-  const members = organizations.filter((item) => item.category === group.id);
+  const members = organizations.filter((item) =>
+    group.categories.includes(item.category),
+  );
 
   return {
     ...group,

@@ -405,6 +405,36 @@
     "category": "company"
   },
   {
+    "id": "clickhouse",
+    "name": "ClickHouse",
+    "href": "https://clickhouse.com/",
+    "displayHeight": 37,
+    "light": {
+      "width": 468,
+      "height": 93
+    },
+    "dark": {
+      "width": 468,
+      "height": 93
+    },
+    "category": "company"
+  },
+  {
+    "id": "holmesgpt",
+    "name": "HolmesGPT",
+    "href": "https://www.cncf.io/projects/holmesgpt/",
+    "displayHeight": 36,
+    "light": {
+      "width": 554,
+      "height": 109
+    },
+    "dark": {
+      "width": 554,
+      "height": 109
+    },
+    "category": "project"
+  },
+  {
     "id": "illinois",
     "name": "University of Illinois Urbana-Champaign",
     "href": "https://illinois.edu/",
